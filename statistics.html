@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager Statistics</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Task Manager Statistics</h1>
+    <p>Overview of your team's tasks</p>
+
+    <nav>
+        <a href="index.html">Task Manager</a>
+        <a href="statistics.html">Statistics</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="card">
+        <h2>Task Overview</h2>
+
+        <div class="statistics-grid">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Incomplete</h3>
+                <p id="incompleteTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completion Rate</h3>
+                <p id="completionRate">0%</p>
+            </div>
+
+        </div>
+
+        <button id="refreshButton">
+            Refresh Statistics
+        </button>
+
+        <p id="statisticsMessage"></p>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Tasks by Category</h2>
+
+        <div id="categoryStatistics">
+            Loading statistics...
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Developer Information</h2>
+
+        <p>
+            Statistics page implemented by:
+            <strong>73625</strong>
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Vistula Task Manager – Team Project IT</p>
+</footer>
+
+<script src="./js/config.js"></script>
+<script src="./js/statistics.js"></script>
+
+</body>
+</html>

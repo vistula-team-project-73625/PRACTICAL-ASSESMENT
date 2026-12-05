@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Supabase Connection Test</title>
+</head>
+<body>
+
+<h1>Supabase Connection Test</h1>
+
+<button onclick="testConnection()">
+    Test Database Connection
+</button>
+
+<pre id="result"></pre>
+
+<script src="./js/config.js"></script>
+
+<script>
+    async function testConnection() {
+        const result = document.getElementById("result");
+
+        try {
+            const categories = await apiRequest(
+                "categories?select=*"
+            );
+
+            result.textContent =
+                JSON.stringify(categories, null, 2);
+
+        } catch (error) {
+            result.textContent = "ERROR: " + error.message;
+        }
+    }
+</script>
+
+</body>
+</html>
