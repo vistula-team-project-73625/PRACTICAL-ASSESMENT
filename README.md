@@ -92,6 +92,6 @@ https://USERNAME.github.io/vistula-task-manager-extended/
 
 ## Pull Requests
 
-Partner repository Pull Request: ADD_LINK_HERE
+Partner repository Pull Request: https://github.com/73491MUDYIWACARLTON/vistula-task-manager-extended.git
 
-My repository Pull Request: ADD_LINK_HERE
+My repository Pull Request: 
